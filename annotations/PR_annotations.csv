@@ -1,5 +1,5 @@
 mapping_id,notation,related_si_quantity,confirmation_status,comment
-PR/Photo-1.1.1::LUIN,PR/Photo-1.1.1,LUIN,confirmed,
+PR/Photo-1.1.1::LUIN,PR/Photo-1.1.1,LUIN,confirmed,[MC-NIST] Agree with the mapping. My comment is with respect to the individual_service. NIST is now calibrating Illuminant L sources. Will that be a different mapping? or is this mapping limited because of the tungsten lamp. This comment covers several mappings.
 PR/Photo-1.2.1::ILLU-1,PR/Photo-1.2.1,ILLU-1,pending CC,
 PR/Photo-1.3.1::LUFL,PR/Photo-1.3.1,LUFL,confirmed,
 PR/Photo-1.3.2::LUFL,PR/Photo-1.3.2,LUFL,confirmed,
@@ -11,8 +11,8 @@ PR/Photo-1.8.0::LUXP,PR/Photo-1.8.0,LUXP,confirmed,
 PR/Photo-1.8.1::LUXP-1,PR/Photo-1.8.1,LUXP-1,pending CC,
 PR/Detector-2.1.1::RAFL-1,PR/Detector-2.1.1,RAFL-1,pending CC,
 PR/Detector-2.2.2::IRRA-1,PR/Detector-2.2.2,IRRA-1,pending CC,
-PR/Detector-2.2.3::IRRA-1.LENG-1,PR/Detector-2.2.3,IRRA-1.LENG-1,pending BIPM,[TM- Inmetro] Correction needed: the unit should be W-1 m3
-PR/Detector-2.3.0::RADI-1.LENG-1,PR/Detector-2.3.0,RADI-1.LENG-1,pending BIPM,[TM- Inmetro] Correction needed: the unit should be W-1 sr m3
+PR/Detector-2.2.3::IRRA-1.LENG-1,PR/Detector-2.2.3,IRRA-1.LENG-1,pending CC,[TM- Inmetro] Correction needed: the unit should be W-1 m3
+PR/Detector-2.3.0::RADI-1.LENG-1,PR/Detector-2.3.0,RADI-1.LENG-1,pending CC,[TM- Inmetro] Correction needed: the unit should be W-1 sr m3
 PR/Detector-2.4.0::RAFL-1,PR/Detector-2.4.0,RAFL-1,pending CC,
 PR/Detector-2.5.0::RAFL-1.TIME-1,PR/Detector-2.5.0,RAFL-1.TIME-1,pending CC,
 PR/Detector-2.6.0::RAFL-1,PR/Detector-2.6.0,RAFL-1,pending CC,
@@ -21,18 +21,18 @@ PR/Detector-2.7.1::IRRA-1,PR/Detector-2.7.1,IRRA-1,pending CC,
 PR/Detector-2.8.0::IRRA-1,PR/Detector-2.8.0,IRRA-1,pending CC,
 PR/Detector-2.9.0::IRRA-1,PR/Detector-2.9.0,IRRA-1,pending CC,
 PR/Detector-2.10.0::REXP-1,PR/Detector-2.10.0,REXP-1,pending CC,
-PR/Detector-2.11.0::IRRA-1.LENG-1,PR/Detector-2.11.0,IRRA-1.LENG-1,pending BIPM,[TM- Inmetro] Correction needed: the unit should be W-1 m3
+PR/Detector-2.11.0::IRRA-1.LENG-1,PR/Detector-2.11.0,IRRA-1.LENG-1,pending CC,[TM- Inmetro] Correction needed: the unit should be W-1 m3
 PR/Detector-2.12.1::IRRA-1,PR/Detector-2.12.1,IRRA-1,pending CC,
-PR/Detector-3.1.1::IRRA.LENG-1,PR/Detector-3.1.1,IRRA.LENG-1,confirmed,"[CP-BIPM] Probably we should define the quantity 'spectral irradiance' (e-ILV 17-21-056), equivalent to irradiance per wavelength // We should define wavelength (e-ILV 17-21-025) --- [TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF."
-PR/Detector-3.1.2::IRRA.LENG-1,PR/Detector-3.1.2,IRRA.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
-PR/Detector-3.2.1::RADI.LENG-1,PR/Detector-3.2.1,RADI.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
-PR/Detector-3.2.2::RADI.LENG-1,PR/Detector-3.2.2,RADI.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
-PR/Detector-3.2.3::RADI.LENG-1,PR/Detector-3.2.3,RADI.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.1.1::IRRA.LENG-1,PR/Detector-3.1.1,IRRA.LENG-1,pending CC,"[CP-BIPM] Probably we should define the quantity 'spectral irradiance' (e-ILV 17-21-056), equivalent to irradiance per wavelength // We should define wavelength (e-ILV 17-21-025) --- [TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF."
+PR/Detector-3.1.2::IRRA.LENG-1,PR/Detector-3.1.2,IRRA.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.2.1::RADI.LENG-1,PR/Detector-3.2.1,RADI.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.2.2::RADI.LENG-1,PR/Detector-3.2.2,RADI.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.2.3::RADI.LENG-1,PR/Detector-3.2.3,RADI.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
 PR/Detector-3.3.1::RAFL,PR/Detector-3.3.1,RAFL,confirmed,
-PR/Detector-3.4.1::RAIN.LENG-1,PR/Detector-3.4.1,RAIN.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
-PR/Detector-3.4.2::RAIN.LENG-1,PR/Detector-3.4.2,RAIN.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
-PR/Detector-3.5.0::RAFL.LENG-1,PR/Detector-3.5.0,RAFL.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
-PR/Detector-3.5.1::RAFL.LENG-1,PR/Detector-3.5.1,RAFL.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.4.1::RAIN.LENG-1,PR/Detector-3.4.1,RAIN.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.4.2::RAIN.LENG-1,PR/Detector-3.4.2,RAIN.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.5.0::RAFL.LENG-1,PR/Detector-3.5.0,RAFL.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
+PR/Detector-3.5.1::RAFL.LENG-1,PR/Detector-3.5.1,RAFL.LENG-1,pending CC,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
 PR/Mater-4.1.1::OPTR,PR/Mater-4.1.1,OPTR,confirmed,
 PR/Mater-4.2.1::OPTR,PR/Mater-4.2.1,OPTR,confirmed,
 PR/Mater-4.3.1::OPAB,PR/Mater-4.3.1,OPAB,confirmed,
@@ -40,13 +40,13 @@ PR/Mater-4.4.1::OPAB,PR/Mater-4.4.1,OPAB,confirmed,
 PR/Mater-4.5.1::OPRE,PR/Mater-4.5.1,OPRE,confirmed,
 PR/Mater-4.6.1::OPRE,PR/Mater-4.6.1,OPRE,confirmed,
 PR/Mater-4.7.1::OPRE,PR/Mater-4.7.1,OPRE,confirmed,
-PR/Mater-4.9.0::REXI,PR/Mater-4.9.0,REXI,confirmed,
-PR/Mater-4.10.0::OPEM,PR/Mater-4.10.0,OPEM,confirmed,
-PR/Mater-4.11.0::BRDF,PR/Mater-4.11.0,BRDF,confirmed,
-PR/Mater-4.12.0::OPRF,PR/Mater-4.12.0,OPRF,confirmed,
-PR/Mater-4.13.0::RADF,PR/Mater-4.13.0,RADF,confirmed,
-PR/Mater-4.13.1::RADF,PR/Mater-4.13.1,RADF,confirmed,
-PR/Mater-4.14.0::RADF,PR/Mater-4.14.0,RADF,confirmed,
+PR/Mater-4.9.0::REXI,PR/Mater-4.9.0,REXI,pending CC,
+PR/Mater-4.10.0::OPEM,PR/Mater-4.10.0,OPEM,pending CC,
+PR/Mater-4.11.0::BRDF,PR/Mater-4.11.0,BRDF,pending CC,
+PR/Mater-4.12.0::OPRF,PR/Mater-4.12.0,OPRF,pending CC,
+PR/Mater-4.13.0::RADF,PR/Mater-4.13.0,RADF,pending CC,
+PR/Mater-4.13.1::RADF,PR/Mater-4.13.1,RADF,pending CC,
+PR/Mater-4.14.0::RADF,PR/Mater-4.14.0,RADF,pending CC,
 PR/Mater-4.15.0::LENG,PR/Mater-4.15.0,LENG,pending CC,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) ---[TM- Inmetro] Awaiting discussion on meter versus nanometer and creation of specific kind of quantity
 PR/Mater-4.15.1::LENG,PR/Mater-4.15.1,LENG,pending CC,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) ---[TM- Inmetro] Awaiting discussion on meter versus nanometer and creation of specific kind of quantity
 PR/Mater-4.16.0::REFI,PR/Mater-4.16.0,REFI,confirmed,
@@ -62,7 +62,7 @@ PR/Detector-5.4.2::,PR/Detector-5.4.2,,pending CC,[TM - Inmetro] Awaiting a new 
 PR/Detector-5.4.3::,PR/Detector-5.4.3,,pending CC,[TM - Inmetro] Awaiting a new service category for colour quantities.
 PR/Detector-5.5.0::,PR/Detector-5.5.0,,pending CC,[TM - Inmetro] Awaiting the definition of responsivity quantities.
 PR/Detector-5.6.0::,PR/Detector-5.6.0,,pending CC,[TM - Inmetro] Proposed kind of quantity: CRIN; unit: one.
-PR/Detector-5.7.0::RADI.LENG-1,PR/Detector-5.7.0,RADI.LENG-1,pending BIPM,[TM - Inmetro] Correction needed: the unit should be W m-2 sr-1.
+PR/Detector-5.7.0::RADI.LENG-1,PR/Detector-5.7.0,RADI.LENG-1,pending CC,[TM - Inmetro] Correction needed: the unit should be W m-2 sr-1.
 PR/Detector-5.8.0::RAFL,PR/Detector-5.8.0,RAFL,confirmed,
 PR/Detector-5.8.1::RAFL,PR/Detector-5.8.1,RAFL,confirmed,
 PR/Mater-6.1.0::,PR/Mater-6.1.0,,pending CC,[TM - Inmetro] Awaiting a new service category for colour quantities.
@@ -73,18 +73,18 @@ PR/Mater-6.2.1::,PR/Mater-6.2.1,,pending CC,[TM - Inmetro] Awaiting a new servic
 PR/Mater-6.2.2::,PR/Mater-6.2.2,,pending CC,[TM - Inmetro] Awaiting a new service category for colour quantities.
 PR/Mater-6.3.0::,PR/Mater-6.3.0,,pending CC,[TM - Inmetro] Awaiting a new service category for colour quantities.
 PR/Mater-6.4.0::,PR/Mater-6.4.0,,pending CC,[TM - Inmetro] Awaiting a new service category for colour quantities.
-PR/Mater-6.5.0::OPRE,PR/Mater-6.5.0,OPRE,confirmed,
-PR/Mater-6.6.0::GLOS,PR/Mater-6.6.0,GLOS,confirmed,
+PR/Mater-6.5.0::OPRE,PR/Mater-6.5.0,OPRE,pending CC,
+PR/Mater-6.6.0::GLOS,PR/Mater-6.6.0,GLOS,pending CC,
 PR/Mater-6.7.0::OPTR.OPTR-1,PR/Mater-6.7.0,OPTR.OPTR-1,pending CC,[TM- Inmetro] Confirm whether a specific quantity should be created in the SIDF.
-PR/Mater-6.9.0::LUFA,PR/Mater-6.9.0,LUFA,confirmed,
-PR/Mater-6.10.0::LUCO,PR/Mater-6.10.0,LUCO,pending CC,[TM - Inmetro] Should the unit be changed to cd m-2 lx-1?
-PR/Mater-6.12.0::WHIT,PR/Mater-6.12.0,WHIT,confirmed,
+PR/Mater-6.9.0::LUFA,PR/Mater-6.9.0,LUFA,pending CC,
+PR/Mater-6.10.0::LUCO,PR/Mater-6.10.0,LUCO,pending CC,"[MC-NIST] While sr-1 is correct, I prefer cd m-2 lx-1 --- [TM - Inmetro] Should the unit be changed to cd m-2 lx-1?"
+PR/Mater-6.12.0::WHIT,PR/Mater-6.12.0,WHIT,pending CC,
 PR/Fibre-7.1.0::POWM,PR/Fibre-7.1.0,POWM,pending CC,
 PR/Fibre-7.1.0::RAFL-1,PR/Fibre-7.1.0,RAFL-1,pending CC,
-PR/Fibre-7.2.0::LENG,PR/Fibre-7.2.0,LENG,confirmed,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
-PR/Fibre-7.2.1::LENG,PR/Fibre-7.2.1,LENG,confirmed,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
-PR/Fibre-7.2.2::LENG,PR/Fibre-7.2.2,LENG,confirmed,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
-PR/Fibre-7.2.3::LENG,PR/Fibre-7.2.3,LENG,confirmed,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
+PR/Fibre-7.2.0::LENG,PR/Fibre-7.2.0,LENG,pending CC,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
+PR/Fibre-7.2.1::LENG,PR/Fibre-7.2.1,LENG,pending CC,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
+PR/Fibre-7.2.2::LENG,PR/Fibre-7.2.2,LENG,pending CC,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
+PR/Fibre-7.2.3::LENG,PR/Fibre-7.2.3,LENG,pending CC,[CP-BIPM] Probably we should define wavelength (e-ILV 17-21-025) --- [TM-INMETRO] <comments>
 PR/Fibre-7.3.0::ENCL,PR/Fibre-7.3.0,ENCL,confirmed,
 PR/Fibre-7.3.1::ENCL,PR/Fibre-7.3.1,ENCL,confirmed,
 PR/Fibre-7.3.2::LENG,PR/Fibre-7.3.2,LENG,confirmed,
