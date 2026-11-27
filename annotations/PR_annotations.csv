@@ -11,8 +11,8 @@ PR/Photo-1.8.0::LUXP,PR/Photo-1.8.0,LUXP,confirmed,
 PR/Photo-1.8.1::LUXP-1,PR/Photo-1.8.1,LUXP-1,pending CC,
 PR/Detector-2.1.1::RAFL-1,PR/Detector-2.1.1,RAFL-1,pending CC,
 PR/Detector-2.2.2::IRRA-1,PR/Detector-2.2.2,IRRA-1,pending CC,
-PR/Detector-2.2.3::IRRA-1.LENG-1,PR/Detector-2.2.3,IRRA-1.LENG-1,pending CC,[TM- Inmetro] Correction needed: the unit should be W-1 m3
-PR/Detector-2.3.0::RADI-1.LENG-1,PR/Detector-2.3.0,RADI-1.LENG-1,pending CC,[TM- Inmetro] Correction needed: the unit should be W-1 sr m3
+PR/Detector-2.2.3::IRRA-1.LENG-1,PR/Detector-2.2.3,IRRA-1.LENG-1,pending BIPM,[TM- Inmetro] Correction needed: the unit should be W-1 m3
+PR/Detector-2.3.0::RADI-1.LENG-1,PR/Detector-2.3.0,RADI-1.LENG-1,pending BIPM,[TM- Inmetro] Correction needed: the unit should be W-1 sr m3
 PR/Detector-2.4.0::RAFL-1,PR/Detector-2.4.0,RAFL-1,pending CC,
 PR/Detector-2.5.0::RAFL-1.TIME-1,PR/Detector-2.5.0,RAFL-1.TIME-1,pending CC,
 PR/Detector-2.6.0::RAFL-1,PR/Detector-2.6.0,RAFL-1,pending CC,
@@ -21,7 +21,7 @@ PR/Detector-2.7.1::IRRA-1,PR/Detector-2.7.1,IRRA-1,pending CC,
 PR/Detector-2.8.0::IRRA-1,PR/Detector-2.8.0,IRRA-1,pending CC,
 PR/Detector-2.9.0::IRRA-1,PR/Detector-2.9.0,IRRA-1,pending CC,
 PR/Detector-2.10.0::REXP-1,PR/Detector-2.10.0,REXP-1,pending CC,
-PR/Detector-2.11.0::IRRA-1.LENG-1,PR/Detector-2.11.0,IRRA-1.LENG-1,pending CC,[TM- Inmetro] Correction needed: the unit should be W-1 m3
+PR/Detector-2.11.0::IRRA-1.LENG-1,PR/Detector-2.11.0,IRRA-1.LENG-1,pending BIPM,[TM- Inmetro] Correction needed: the unit should be W-1 m3
 PR/Detector-2.12.1::IRRA-1,PR/Detector-2.12.1,IRRA-1,pending CC,
 PR/Detector-3.1.1::IRRA.LENG-1,PR/Detector-3.1.1,IRRA.LENG-1,confirmed,"[CP-BIPM] Probably we should define the quantity 'spectral irradiance' (e-ILV 17-21-056), equivalent to irradiance per wavelength // We should define wavelength (e-ILV 17-21-025) --- [TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF."
 PR/Detector-3.1.2::IRRA.LENG-1,PR/Detector-3.1.2,IRRA.LENG-1,confirmed,[TM- Inmetro] Check whether a specific quantity needs to be created in the SIDF.
